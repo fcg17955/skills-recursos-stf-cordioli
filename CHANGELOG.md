@@ -2,6 +2,10 @@
 
 Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O número tem três partes: a primeira muda quando o método muda a ponto de o trabalho feito pela versão anterior precisar de revisão; a segunda, quando entra regra ou programa novo; a terceira, quando se corrige erro ou se atualiza fonte.
 
+## Versão 1.4.3, de 28/12/2026
+
+O catálogo de instalação pelo Claude Code, `.claude-plugin/marketplace.json`, ganhou o campo `renames`, que liga o nome antigo do pacote, `recursos-stf`, ao atual, `recursos-stf-cordioli`. A documentação do Claude Code (https://code.claude.com/docs/en/plugins/host-marketplace) prevê esse campo para que o pacote instalado pelo nome antigo passe a carregar pelo novo, em vez de dar erro de pacote não encontrado. O campo não alcança o nome do próprio catálogo, que mudou na versão 1.4.2, de modo que vale ainda o aviso daquela versão: quem registrou o catálogo pelo nome antigo registra-o de novo, com os comandos do README. O catálogo passou no validador do Claude Code (`claude plugin validate`), e as duas skills, no validador do formato Agent Skills (`skills-ref`, https://agentskills.io/specification). As skills não mudaram, e as fontes não foram relidas nesta versão.
+
 ## Versão 1.4.2, de 28/12/2026
 
 O repositório passou a chamar-se `skills-recursos-stf-cordioli`, e o pacote de instalação pelo Claude Code, `recursos-stf-cordioli`, para que o arquivo baixado leve o sobrenome do autor, como já o levam as pastas das skills. O GitHub redireciona o endereço antigo, ao passo que quem instalou pelo Claude Code registra o catálogo de novo, com os comandos do README. A apresentação do autor ficou igual à do perfil e passou a indicar os outros dois repositórios. As skills não mudaram, e as fontes não foram relidas nesta versão.
