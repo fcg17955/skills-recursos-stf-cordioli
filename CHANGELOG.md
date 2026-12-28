@@ -2,6 +2,10 @@
 
 Cada versão diz a data, o que mudou e a data em que as fontes foram relidas. O número tem três partes: a primeira muda quando o método muda a ponto de o trabalho feito pela versão anterior precisar de revisão; a segunda, quando entra regra ou programa novo; a terceira, quando se corrige erro ou se atualiza fonte.
 
+## Versão 1.4.2, de 28/12/2026
+
+O repositório passou a chamar-se `skills-recursos-stf-cordioli`, e o pacote de instalação pelo Claude Code, `recursos-stf-cordioli`, para que o arquivo baixado leve o sobrenome do autor, como já o levam as pastas das skills. O GitHub redireciona o endereço antigo, ao passo que quem instalou pelo Claude Code registra o catálogo de novo, com os comandos do README. A apresentação do autor ficou igual à do perfil e passou a indicar os outros dois repositórios. As skills não mudaram, e as fontes não foram relidas nesta versão.
+
 ## Versão 1.4.1, de 20/12/2026
 
 Foram lidos por inteiro, na pesquisa de jurisprudência do Supremo Tribunal Federal (https://jurisprudencia.stf.jus.br), os doze acórdãos do Tribunal que as skills ainda citavam sem constar da lista `references/precedentes-lidos.md`: Rcl 99.545 AgR, com os embargos de declaração, Rcl 74.882 AgR-ED, Rcl 86.996 AgR, Rcl 90.423 AgR, Rcl 96.417 ED-AgR, ARE 1.570.471 AgR-segundo, HC 213.330 AgR, ARE 993.407, ARE 1.608.071 AgR, AI 624.337 AgR, ARE 713.213 AgR e ARE 680.288 AgR. Onze entraram na lista, cada um com o uso e o limite, e o ARE 680.288 AgR passou ao grupo dos que não se citam, porque não trata da matéria para a qual vinha citado. Com isso, o programa `scripts/conferir_peca_stf.py`, rodado em todos os arquivos das duas skills, não acusa mais nenhum precedente fora da lista. Do RE 636.553, que a lista dá como paradigma do Tema 445 e não do 339, foram lidos por inteiro o acórdão da repercussão geral e o do mérito, de 83 páginas.

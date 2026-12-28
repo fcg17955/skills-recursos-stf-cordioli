@@ -42,13 +42,13 @@ As duas skills se completam e se instalam juntas.
 No Claude Code, registra-se este repositório como marketplace (catálogo de plugins, que são pacotes de extensão) e instala-se o plugin das duas skills:
 
 ```
-/plugin marketplace add fcg17955/skills-recursos-stf
-/plugin install recursos-stf@skills-recursos-stf
+/plugin marketplace add fcg17955/skills-recursos-stf-cordioli
+/plugin install recursos-stf-cordioli@skills-recursos-stf-cordioli
 ```
 
 Sem o sistema de plugins, basta copiar cada pasta para `~/.claude/skills/`.
 
-No aplicativo do Claude (claude.ai e aplicativo de computador), baixa-se, na página da versão mais recente, https://github.com/fcg17955/skills-recursos-stf/releases/latest, o arquivo `.zip` de cada skill, já montado com a pasta e o `SKILL.md` dentro dela; depois, envia-se cada arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload; a execução de código precisa estar ligada na conta. O arquivo "Source code (zip)" da mesma página traz o repositório inteiro e não serve para esse envio. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
+No aplicativo do Claude (claude.ai e aplicativo de computador), baixa-se, na página da versão mais recente, https://github.com/fcg17955/skills-recursos-stf-cordioli/releases/latest, o arquivo `.zip` de cada skill, já montado com a pasta e o `SKILL.md` dentro dela; depois, envia-se cada arquivo pela página de envio da conta, https://claude.ai/plugins/new/upload; a execução de código precisa estar ligada na conta. O arquivo "Source code (zip)" da mesma página traz o repositório inteiro e não serve para esse envio. O passo a passo oficial está em https://support.claude.com/en/articles/12512180-using-skills-in-claude.
 
 Pela API do Claude, envia-se cada pasta pelos endpoints (endereços do serviço) `/v1/skills`, e a requisição lista a skill em `container.skills`, com a ferramenta de execução de código ligada, conforme https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview.
 
@@ -70,7 +70,7 @@ Relatos de erro e propostas de alteração são bem-vindos, nas condições do a
 
 ## Sobre o autor
 
-Fernando Cordioli Garcia é Bacharel em Direito pela Universidade do Planalto Catarinense (2003), Especialista em Direito Material e Processual Civil e em Direito e Gestão Judiciária para Magistrados. Foi Advogado, inscrito na OAB/SC sob o n.º 19.604, de 2004 a 2007, e Juiz de Direito do Tribunal de Justiça de Santa Catarina de 2007 a 2016. Pesquisa Direitos Humanos e a Lei Orgânica da Magistratura Nacional.
+Fernando Cordioli Garcia é Bacharel em Direito pela Universidade do Planalto Catarinense — UNIPLAC (2003). É Especialista em Direito Material e Processual Civil pela Faculdade de Ciências Sociais de Florianópolis, do Complexo de Ensino Superior de Santa Catarina — CESUSC (2007), e em Direito e Gestão Judiciária para Magistrados pela Universidade Federal de Santa Catarina — UFSC (2008), em convênio com a Academia Judicial do Tribunal de Justiça de Santa Catarina — TJSC. Foi Advogado inscrito na OAB/SC de 2004 a 2007 e, depois, Juiz de Direito do TJSC, de 2007 a 2016, aposentado compulsoriamente. Pesquisa os Direitos Humanos dos magistrados, a Lei Orgânica da Magistratura Nacional — LOMAN e o Assédio Moral dentro das instituições. É autor também da skill de petição individual à Comissão Interamericana de Direitos Humanos, publicada em https://github.com/fcg17955/skills-direitos-humanos-cordioli, e da skill de atualização de valores judiciais e memorial de cálculo, publicada em https://github.com/fcg17955/skills-calculo-judicial-cordioli.
 
 Currículo Lattes: https://lattes.cnpq.br/9630173863817943
 ORCID: https://orcid.org/0009-0005-8207-3581
@@ -78,6 +78,6 @@ LinkedIn: https://www.linkedin.com/in/fernando-cordioli-garcia-5a773629b/
 
 ## Licença e crédito
 
-Copyright (c) 2026 Fernando Cordioli Garcia. Os arquivos deste repositório estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), cujo texto integral está no arquivo `LICENSE`. Qualquer pessoa pode copiar, distribuir e adaptar o material, inclusive para fim comercial, desde que dê o crédito ao autor, indique a licença e diga se fez alterações. Forma de crédito: "Fernando Cordioli Garcia, skills recurso-extraordinario-stf-cordioli e agravo-re-stf-cordioli, licença CC BY 4.0", seguida do endereço https://github.com/fcg17955/skills-recursos-stf.
+Copyright (c) 2026 Fernando Cordioli Garcia. Os arquivos deste repositório estão sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), cujo texto integral está no arquivo `LICENSE`. Qualquer pessoa pode copiar, distribuir e adaptar o material, inclusive para fim comercial, desde que dê o crédito ao autor, indique a licença e diga se fez alterações. Forma de crédito: "Fernando Cordioli Garcia, skills recurso-extraordinario-stf-cordioli e agravo-re-stf-cordioli, licença CC BY 4.0", seguida do endereço https://github.com/fcg17955/skills-recursos-stf-cordioli.
 
 As obras e a skill de terceiro aproveitadas, com autor, licença e endereço, estão em `THIRD_PARTY_NOTICES.md`.
